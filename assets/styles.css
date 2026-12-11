@@ -1,0 +1,200 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', 'Noto Sans Bengali', 'Segoe UI', sans-serif;
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1180px;
+}
+
+/* Hero banner */
+.hero-card {
+    background: linear-gradient(135deg, #0F4C81 0%, #0D9488 100%);
+    color: #FFFFFF;
+    padding: 2.25rem 2.5rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 8px 24px rgba(15, 76, 129, 0.12);
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    color: #F0FDFA;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    padding: 0.28rem 0.75rem;
+    border-radius: 999px;
+    margin-bottom: 0.9rem;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: 2.05rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0 0 0.65rem 0;
+    color: #FFFFFF;
+}
+
+.hero-subtitle {
+    font-size: 1.02rem;
+    line-height: 1.6;
+    color: #E2E8F0;
+    margin: 0;
+    max-width: 780px;
+}
+
+/* Surface cards */
+.surface-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 1.35rem 1.45rem;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    height: 100%;
+}
+
+.card-kicker {
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #0D9488;
+    margin-bottom: 0.35rem;
+}
+
+.card-title {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #0F172A;
+    margin-bottom: 0.45rem;
+}
+
+.card-body {
+    font-size: 0.93rem;
+    line-height: 1.55;
+    color: #475569;
+    margin: 0;
+}
+
+/* KPI stat card */
+.kpi-card {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-top: 3px solid #0D9488;
+    border-radius: 12px;
+    padding: 1.05rem 1.2rem;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+}
+
+.kpi-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #64748B;
+    margin-bottom: 0.3rem;
+}
+
+.kpi-value {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #0F172A;
+    line-height: 1.2;
+}
+
+.kpi-note {
+    font-size: 0.78rem;
+    color: #64748B;
+    margin-top: 0.25rem;
+}
+
+/* Prediction label card */
+.pred-row-card {
+    background: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-left: 4px solid #0D9488;
+    border-radius: 12px;
+    padding: 0.95rem 1.15rem;
+    margin-bottom: 0.7rem;
+}
+
+.pred-label-title {
+    font-size: 1.08rem;
+    font-weight: 600;
+    color: #0F172A;
+    font-family: 'Noto Sans Bengali', 'Inter', sans-serif;
+}
+
+.pred-score-pill {
+    display: inline-block;
+    background: #F0FDFA;
+    border: 1px solid #99F6E4;
+    color: #0F766E;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+/* Medical disclaimer box */
+.disclaimer-box {
+    background: #F0F9FF;
+    border: 1px solid #BAE6FD;
+    border-left: 4px solid #0284C7;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    color: #0C4A6E;
+    font-size: 0.91rem;
+    line-height: 1.55;
+    margin: 1rem 0;
+}
+
+.urgent-notice-box {
+    background: #FFFBEB;
+    border: 1px solid #FDE68A;
+    border-left: 4px solid #D97706;
+    border-radius: 12px;
+    padding: 0.9rem 1.15rem;
+    color: #78350F;
+    font-size: 0.89rem;
+    line-height: 1.5;
+    margin-top: 0.75rem;
+}
+
+/* Section header */
+.section-header {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #0F172A;
+    margin-top: 1.25rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+/* Sidebar branding */
+.sidebar-brand {
+    background: linear-gradient(135deg, #0F4C81 0%, #0D9488 100%);
+    color: #FFFFFF;
+    padding: 1rem 1.1rem;
+    border-radius: 12px;
+    margin-bottom: 1rem;
+}
+
+.sidebar-brand-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 0.2rem 0;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.78rem;
+    color: #E2E8F0;
+    margin: 0;
+}

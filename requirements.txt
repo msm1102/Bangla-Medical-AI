@@ -1,0 +1,12 @@
+# Tested dependency versions for Bangla Medical AI
+# Python 3.11 / 3.12 (recommended for exact artifact parity, e.g., Streamlit Cloud): uses scikit-learn==1.6.1
+# Python 3.14+ (locally tested on Windows with Python 3.14.0): uses scikit-learn==1.10.0 (no cp314 wheel for 1.6.1)
+scikit-learn==1.6.1; python_version < "3.14"
+scikit-learn==1.10.0; python_version >= "3.14"
+joblib==1.6.0
+streamlit==1.68.0
+pandas==3.1.2
+numpy==2.5.5
+openpyxl==3.1.5
+plotly==7.2.0
+scipy==1.18.1

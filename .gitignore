@@ -1,0 +1,35 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local logs / temp
+*.log
+*.tmp
+
+# Original dataset (never publish dataset or private patient information)
+dataset/
+*.xlsx
+*.xls
+
+# Notebooks & redundant/legacy saved model artifacts
+notebooks/
+saved_models/*.pkl
+
